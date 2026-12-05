@@ -1,5 +1,8 @@
 # IBM HR Analytics: Employee Attrition Analysis
 
+## Power BI Dashboard
+![Dashboard](ibm_dashboard.png)
+
 Exploratory data analysis of the IBM HR dataset to understand **why employees leave**
 and which groups are most at risk. The cleaned output feeds a Power BI dashboard.
 
